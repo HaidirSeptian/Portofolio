@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="id" data-bs-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pengalaman, Kepemimpinan &amp; Penghargaan — M Haidir Septian</title>
+  <meta name="description" content="Rekam jejak pengalaman, kepemimpinan Ketua Umum UKM English Club Polinela, EPA National 2026, Theatre in Motion Vol II, serta 3 penghargaan IoT & Embedded System M Haidir Septian." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5.3.3 CSS & Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Multi-Page Transition Curtain -->
+  <div class="page-transition-curtain">
+    <div class="curtain-loader-badge mb-2" id="curtainLabel">04 • Pengalaman &amp; Juara</div>
+    <div class="small text-white-50">M Haidir Septian • Interactive Portfolio</div>
+  </div>
+
+  <!-- Custom Magnetic Cursor -->
+  <div id="cursor-dot" class="cursor-dot d-none d-lg-block"></div>
+  <div id="cursor-ring" class="cursor-ring d-none d-lg-block"></div>
+
+  <!-- TOP FLOATING MULTI-PAGE NAVBAR -->
+  <nav class="floating-nav" aria-label="Main Navigation">
+    <div class="nav-pill-container">
+      <a href="index.html" class="nav-brand-chip" data-page-transition data-page-title="01 • Beranda & Playground">
+        <img src="assets/profile-haidir.jpg" alt="M Haidir Septian" class="nav-avatar" />
+        <span class="fw-extrabold">Haidir.dev</span>
+        <span class="status-dot"></span>
+      </a>
+
+      <div class="nav-links d-none d-lg-flex align-items-center gap-1">
+        <a href="index.html" class="nav-pill-link" data-page-transition data-page-title="01 • Interactive Playground">
+          <i class="bi bi-controller"></i> Beranda
+        </a>
+        <a href="about.html" class="nav-pill-link" data-page-transition data-page-title="02 • Profil, Pendidikan & Skill Lab">
+          <i class="bi bi-person-badge"></i> Profil &amp; Keahlian
+        </a>
+        <a href="projects.html" class="nav-pill-link" data-page-transition data-page-title="03 • Laboratorium Proyek & Simulator">
+          <i class="bi bi-cpu"></i> Lab Proyek
+        </a>
+        <a href="experience.html" class="nav-pill-link active" data-page-transition data-page-title="04 • Kepemimpinan & Penghargaan">
+          <i class="bi bi-trophy"></i> Pengalaman &amp; Juara
+        </a>
+        <a href="contact.html" class="nav-pill-link" data-page-transition data-page-title="05 • Portal HRD & Kontak">
+          <i class="bi bi-briefcase"></i> Portal HRD
+        </a>
+      </div>
+
+      <div class="nav-actions d-flex align-items-center gap-2">
+        <button type="button" class="btn-canvas-tool d-none d-sm-inline-flex align-items-center gap-1" data-bs-toggle="modal" data-bs-target="#hrdQuickModal">
+          <i class="bi bi-command text-danger"></i> <span>HRD</span> <span class="kbd-hint">Ctrl+K</span>
+        </button>
+        <button type="button" class="btn-canvas-tool" id="btnThemeToggle">
+          <i class="bi bi-moon-stars-fill" id="themeIcon"></i>
+        </button>
+        <a href="assets/CV-M-Haidir-Septian.pdf" target="_blank" class="btn btn-sm btn-dark rounded-pill px-3 fw-bold">
+          <i class="bi bi-file-earmark-pdf-fill text-danger me-1"></i>Unduh CV
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- MOBILE BOTTOM NAVIGATION BAR -->
+  <div class="mobile-bottom-nav d-lg-none">
+    <a href="index.html" class="mobile-nav-item" data-page-transition data-page-title="Beranda"><i class="bi bi-controller"></i><span>Beranda</span></a>
+    <a href="about.html" class="mobile-nav-item" data-page-transition data-page-title="Profil & Skill"><i class="bi bi-person-badge"></i><span>Profil</span></a>
+    <a href="projects.html" class="mobile-nav-item" data-page-transition data-page-title="Lab Proyek"><i class="bi bi-cpu"></i><span>Proyek</span></a>
+    <a href="experience.html" class="mobile-nav-item active" data-page-transition data-page-title="Prestasi"><i class="bi bi-trophy"></i><span>Juara</span></a>
+    <a href="contact.html" class="mobile-nav-item" data-page-transition data-page-title="Portal HRD"><i class="bi bi-briefcase"></i><span>HRD</span></a>
+  </div>
+
+  <!-- SUBPAGE HERO -->
+  <section class="subpage-hero">
+    <div class="container">
+      <div class="subpage-hero-card reveal-up">
+        <div class="row g-4 align-items-center">
+          <div class="col-12 col-lg-8">
+            <span class="section-eyebrow">HALAMAN 04 • HALL OF FAME &amp; LEADERSHIP TIMELINE</span>
+            <h1 class="display-6 fw-extrabold mb-3">Tiga Penghargaan Kompetisi IoT/AI &amp; Rekam Jejak Kepemimpinan</h1>
+            <p class="text-muted mb-0">
+              Terbukti berprestasi di tingkat kabupaten, nasional, dan internasional, serta memimpin acara berskala nasional dan pementasan seni kampus dengan capaian melampaui target.
+            </p>
+          </div>
+          <div class="col-12 col-lg-4 text-lg-end">
+            <a href="contact.html" class="btn btn-danger rounded-pill px-4 py-2 fw-bold" data-page-transition data-page-title="05 • Portal HRD & Kontak">
+              Buka Portal Rekrutmen HRD &rarr;
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       HALL OF FAME: 3 PENGHARGAAN KOMPETISI (Interactive Confetti Cards)
+       ===================================================================== -->
+  <section class="pb-5">
+    <div class="container">
+      <div class="d-flex justify-content-between align-items-end mb-4 reveal-up">
+        <div>
+          <span class="section-eyebrow">PENGHARGAAN KOMPETISI</span>
+          <h2 class="section-title mb-0">Prestasi Internasional, Nasional &amp; Daerah</h2>
+        </div>
+        <span class="small text-muted d-none d-md-inline"><i class="bi bi-hand-index-thumb me-1"></i>Klik kartu penghargaan untuk merayakan</span>
+      </div>
+
+      <div class="row g-4">
+        <!-- Award 1: Juara 2 TeknoCom 2026 International Competition -->
+        <div class="col-12 col-md-4 reveal-up">
+          <div class="award-card award-gold tilt-card p-4 h-100" onclick="window.spawnConfettiBurst(event.clientX, event.clientY, 22)" role="button" tabindex="0">
+            <div class="d-flex justify-content-between align-items-start mb-3">
+              <span class="award-medal"><i class="bi bi-trophy-fill"></i></span>
+              <span class="badge rounded-pill text-bg-warning fw-bold">International • 2026</span>
+            </div>
+            <div class="extra-small fw-extrabold text-uppercase text-warning-emphasis mb-1">JUARA 2</div>
+            <h3 class="h5 fw-extrabold mb-1">Embedded System Competition</h3>
+            <div class="small fw-bold text-primary mb-2">TeknoCom 2026 International Competition</div>
+            <p class="small text-muted mb-0">
+              Diselenggarakan oleh <strong>Universitas Teknokrat Indonesia</strong>. Meraih podium kedua tingkat internasional dalam pengembangan sistem tertanam (embedded system).
+            </p>
+          </div>
+        </div>
+
+        <!-- Award 2: Juara 3 Lomba IoT ITechnoCup 2026 PNJ -->
+        <div class="col-12 col-md-4 reveal-up">
+          <div class="award-card award-silver tilt-card p-4 h-100" onclick="window.spawnConfettiBurst(event.clientX, event.clientY, 22)" role="button" tabindex="0">
+            <div class="d-flex justify-content-between align-items-start mb-3">
+              <span class="award-medal" style="background: rgba(14,165,233,0.14); color: #0284c7;"><i class="bi bi-award-fill"></i></span>
+              <span class="badge rounded-pill text-bg-info fw-bold">Nasional • 2026</span>
+            </div>
+            <div class="extra-small fw-extrabold text-uppercase text-info-emphasis mb-1">JUARA 3</div>
+            <h3 class="h5 fw-extrabold mb-1">Lomba IoT ITechnoCup 2026</h3>
+            <div class="small fw-bold text-primary mb-2">HMP TIK — Politeknik Negeri Jakarta</div>
+            <p class="small text-muted mb-0">
+              Meraih juara ketiga tingkat nasional pada ajang kompetisi Internet of Things (IoT) yang diselenggarakan oleh HMP TIK Politeknik Negeri Jakarta (PNJ).
+            </p>
+          </div>
+        </div>
+
+        <!-- Award 3: Juara Harapan 2 Krenova Bang Radin -->
+        <div class="col-12 col-md-4 reveal-up">
+          <div class="award-card award-bronze tilt-card p-4 h-100" onclick="window.spawnConfettiBurst(event.clientX, event.clientY, 22)" role="button" tabindex="0">
+            <div class="d-flex justify-content-between align-items-start mb-3">
+              <span class="award-medal" style="background: rgba(16,185,129,0.14); color: #059669;"><i class="bi bi-lightbulb-fill"></i></span>
+              <span class="badge rounded-pill text-bg-success fw-bold">Kab. Lampung Selatan</span>
+            </div>
+            <div class="extra-small fw-extrabold text-uppercase text-success mb-1">JUARA HARAPAN 2</div>
+            <h3 class="h5 fw-extrabold mb-1">Krenova Bang Radin</h3>
+            <div class="small fw-bold text-primary mb-2">Pemerintah Kab. Lampung Selatan</div>
+            <p class="small text-muted mb-0">
+              Penghargaan inovasi daerah dengan karya unggulan: <strong>“Smart Feeder Berbasis AI”</strong> untuk otomasi pemberi pakan pintar berbasis IoT.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       TIMELINE PENGALAMAN & PROYEK + SERTIFIKASI DICODING/IDCAMP
+       ===================================================================== -->
+  <section class="py-5 bg-body-tertiary">
+    <div class="container">
+      <div class="row g-5">
+
+        <!-- Left: 5-Item Interactive Timeline -->
+        <div class="col-12 col-lg-7 reveal-up">
+          <span class="section-eyebrow">PENGALAMAN &amp; PROYEK</span>
+          <h2 class="section-title mb-4">Rekam Jejak Kepemimpinan &amp; Rekayasa Sistem</h2>
+
+          <div class="timeline-wrapper">
+            <!-- 1. Ketua Umum UKM English Club Polinela -->
+            <div class="timeline-card active-role">
+              <div class="timeline-dot"></div>
+              <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-2">
+                <span class="badge rounded-pill text-bg-dark">2026 – 2027</span>
+                <span class="extra-small fw-extrabold text-danger text-uppercase">UKM English Club Politeknik Negeri Lampung</span>
+              </div>
+              <h3 class="h5 fw-extrabold mb-2">Ketua Umum</h3>
+              <ul class="small text-muted ps-3 mb-0">
+                <li class="mb-1">Memimpin dan mengkoordinasikan seluruh program kerja organisasi serta manajemen anggota.</li>
+                <li class="mb-1">Mengelola komunikasi internal dan eksternal guna meningkatkan peran serta mahasiswa.</li>
+                <li>Mengarahkan pelaksanaan kegiatan dari tahap perencanaan hingga evaluasi.</li>
+              </ul>
+            </div>
+
+            <!-- 2. Penanggung Jawab English Proficiency Awards National 2026 -->
+            <div class="timeline-card">
+              <div class="timeline-dot"></div>
+              <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-2">
+                <span class="badge rounded-pill text-bg-primary">17-18 &amp; 24-25 Oktober 2026</span>
+                <span class="badge bg-success-subtle text-success-emphasis rounded-pill">Target 120 Peserta Tercapai (100%)</span>
+              </div>
+              <h3 class="h5 fw-extrabold mb-1">Penanggung Jawab — English Proficiency Awards National</h3>
+              <div class="small fw-bold text-primary mb-2">Kompetisi Bahasa Inggris Tingkat Nasional 2026</div>
+              <ul class="small text-muted ps-3 mb-0">
+                <li class="mb-1">Memimpin dan mengawasi seluruh rangkaian ajang kompetisi tingkat nasional English Proficiency Awards 2026.</li>
+                <li class="mb-1">Mengoordinasikan panitia lintas divisi, mengelola lini masa program, dan memastikan target acara tercapai.</li>
+                <li class="mb-1">Menjalin kemitraan strategis dengan pihak eksternal, juri, serta instansi terkait.</li>
+                <li><strong>Terlaksana pada 17-18 dan 24-25 Oktober 2026 dengan target 120 peserta tercapai.</strong></li>
+              </ul>
+            </div>
+
+            <!-- 3. Penanggung Jawab Theatre in Motion Vol II -->
+            <div class="timeline-card">
+              <div class="timeline-dot"></div>
+              <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-2">
+                <span class="badge rounded-pill text-bg-warning fw-bold">25 Juli 2026 • GSG Polinela</span>
+                <span class="badge bg-danger-subtle text-danger-emphasis rounded-pill fw-bold">132 Hadir dari Target 75 (176%!)</span>
+              </div>
+              <h3 class="h5 fw-extrabold mb-1">Penanggung Jawab — Theatre in Motion Vol II</h3>
+              <div class="small fw-bold text-danger mb-2">Pementasan “Theatre in Motion Vol II: Aladdin Musical Drama”</div>
+              <ul class="small text-muted ps-3 mb-0">
+                <li class="mb-1">Memimpin penyelenggaraan pementasan teater <strong>“Theatre in Motion Vol II: Aladdin Musical Drama”</strong> di Gedung Serba Guna (GSG) Polinela pada 25 Juli 2026.</li>
+                <li>Berkolaborasi dengan <strong>UKM Bidang Seni</strong> dan <strong>Komunitas Polinela Creative</strong>; mencatat kehadiran <strong>132 orang dari target 75 peserta (176% capaian)</strong>.</li>
+              </ul>
+            </div>
+
+            <!-- 4. Web Developer / Pengembang Sistem -->
+            <div class="timeline-card">
+              <div class="timeline-dot"></div>
+              <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-2">
+                <span class="badge rounded-pill bg-primary-subtle text-primary-emphasis">Proyek Rekayasa Perangkat Lunak</span>
+                <span class="extra-small fw-bold text-muted">PHP • Python • JavaScript • MySQL</span>
+              </div>
+              <h3 class="h5 fw-extrabold mb-2">Web Developer / Pengembang Sistem</h3>
+              <ul class="small text-muted ps-3 mb-0">
+                <li class="mb-1">Merancang dan mengembangkan website serta sistem administrasi berbasis web menggunakan <strong>PHP, Python, JavaScript, dan MySQL</strong>.</li>
+                <li class="mb-1">Mengelola integrasi database agar aliran data sistem berjalan aman dan terstruktur.</li>
+                <li>Melakukan pemeliharaan dan pengujian fungsi sistem secara berkala.</li>
+              </ul>
+            </div>
+
+            <!-- 5. Smart Feeder Berbasis AI (IoT) -->
+            <div class="timeline-card mb-0">
+              <div class="timeline-dot"></div>
+              <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-2">
+                <span class="badge rounded-pill bg-success-subtle text-success-emphasis">Proyek AI &amp; IoT</span>
+                <span class="extra-small fw-bold text-muted">AI • Internet of Things</span>
+              </div>
+              <h3 class="h5 fw-extrabold mb-2">Smart Feeder Berbasis AI (IoT)</h3>
+              <ul class="small text-muted ps-3 mb-0">
+                <li>Mengembangkan karya pemberi pakan pintar berbasis <strong>Artificial Intelligence (AI)</strong> dan <strong>Internet of Things (IoT)</strong>.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Sertifikasi Pelatihan & Ringkasan Dampak -->
+        <div class="col-12 col-lg-5 reveal-up">
+          <span class="section-eyebrow">SERTIFIKASI RESMI (2025)</span>
+          <h2 class="section-title mb-4">Lisensi Dicoding &amp; IDCamp</h2>
+
+          <div class="d-grid gap-3 mb-4">
+            <div class="bento-card tilt-card p-4">
+              <div class="d-flex align-items-center gap-3 mb-2">
+                <span class="icon-box bg-warning-subtle text-warning-emphasis"><i class="bi bi-terminal-plus"></i></span>
+                <div>
+                  <span class="badge bg-secondary-subtle text-secondary-emphasis extra-small">2025</span>
+                  <div class="small fw-bold text-muted">Dicoding / IDCamp</div>
+                </div>
+              </div>
+              <h3 class="h6 fw-extrabold mb-1">Prompt Engineering for Software Developer</h3>
+              <p class="extra-small text-muted mb-0">
+                Pemanfaatan rekayasa prompt AI terstruktur untuk akselerasi penulisan kode, dokumentasi teknis, debugging, dan arsitektur aplikasi.
+              </p>
+            </div>
+
+            <div class="bento-card tilt-card p-4">
+              <div class="d-flex align-items-center gap-3 mb-2">
+                <span class="icon-box bg-success-subtle text-success"><i class="bi bi-robot"></i></span>
+                <div>
+                  <span class="badge bg-secondary-subtle text-secondary-emphasis extra-small">2025</span>
+                  <div class="small fw-bold text-muted">Dicoding / IDCamp</div>
+                </div>
+              </div>
+              <h3 class="h6 fw-extrabold mb-1">Belajar Dasar AI</h3>
+              <p class="extra-small text-muted mb-0">
+                Pemahaman fundamental Artificial Intelligence, Machine Learning, serta pengolahan data untuk solusi teknologi cerdas.
+              </p>
+            </div>
+
+            <div class="bento-card tilt-card p-4">
+              <div class="d-flex align-items-center gap-3 mb-2">
+                <span class="icon-box bg-primary-subtle text-primary"><i class="bi bi-hdd-network-fill"></i></span>
+                <div>
+                  <span class="badge bg-secondary-subtle text-secondary-emphasis extra-small">2025</span>
+                  <div class="small fw-bold text-muted">IDCamp</div>
+                </div>
+              </div>
+              <h3 class="h6 fw-extrabold mb-1">AI Back-End Developer Learning Path</h3>
+              <p class="extra-small text-muted mb-0">
+                Pengembangan layanan back-end modern yang andal, aman, dan terintegrasi dengan kemampuan Artificial Intelligence.
+              </p>
+            </div>
+          </div>
+
+          <!-- Highlight Summary Box for HRD -->
+          <div class="bento-card p-4 border-danger border-opacity-25">
+            <h4 class="h6 fw-extrabold text-danger mb-2"><i class="bi bi-stars me-1"></i>Mengapa Rekam Jejak Ini Penting bagi HRD?</h4>
+            <p class="extra-small text-muted mb-3">
+              M Haidir Septian tidak hanya menguasai pemrograman (<strong>PHP, Python, JS, MySQL</strong>) dan meraih <strong>3 juara IoT/Embedded</strong>, tetapi juga terbukti mampu memimpin tim lintas divisi hingga mencapai <strong>100% target peserta nasional (EPA 2026)</strong> dan <strong>176% target kehadiran acara (Theatre in Motion Vol II)</strong>.
+            </p>
+            <a href="contact.html" class="btn btn-sm btn-danger rounded-pill w-100 fw-bold" data-page-transition data-page-title="05 • Portal HRD & Kontak">
+              Uji Kecocokan Kandidat di Portal HRD &rarr;
+            </a>
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="py-4 border-top">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+      <div class="small text-muted">&copy; 2026 <strong>M Haidir Septian</strong> • Halaman 04: Pengalaman &amp; Juara</div>
+      <div class="d-flex gap-2">
+        <a href="projects.html" class="btn btn-sm btn-outline-secondary rounded-pill px-3" data-page-transition data-page-title="03 • Lab Proyek">&larr; Halaman 03: Lab Proyek</a>
+        <a href="contact.html" class="btn btn-sm btn-danger rounded-pill px-3 fw-bold" data-page-transition data-page-title="05 • Portal HRD">Halaman 05: Portal HRD &rarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- HRD QUICK COMMAND MODAL -->
+  <div class="modal fade" id="hrdQuickModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content rounded-4 border-0 shadow-lg">
+        <div class="modal-header border-bottom px-4 py-3">
+          <h5 class="modal-title h6 fw-extrabold mb-0"><i class="bi bi-command text-danger me-2"></i>Menu Cepat HRD &amp; Navigasi</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Tutup"></button>
+        </div>
+        <div class="modal-body p-3">
+          <div class="d-grid gap-1">
+            <a href="index.html" class="contact-quick-item" data-page-transition data-page-title="01 • Beranda"><i class="bi bi-controller text-danger"></i> <span class="small fw-bold">01. Beranda &amp; Interactive Playground</span></a>
+            <a href="about.html" class="contact-quick-item" data-page-transition data-page-title="02 • Profil & Skill Lab"><i class="bi bi-person-badge text-primary"></i> <span class="small fw-bold">02. Profil, Pendidikan &amp; Terminal Skill Lab</span></a>
+            <a href="projects.html" class="contact-quick-item" data-page-transition data-page-title="03 • Lab Proyek"><i class="bi bi-cpu text-success"></i> <span class="small fw-bold">03. Laboratorium Proyek &amp; 4 Simulator Live</span></a>
+            <a href="experience.html" class="contact-quick-item" data-page-transition data-page-title="04 • Pengalaman & Juara"><i class="bi bi-trophy text-warning"></i> <span class="small fw-bold">04. Kepemimpinan, Teater, Juara &amp; Sertifikasi</span></a>
+            <a href="contact.html" class="contact-quick-item" data-page-transition data-page-title="05 • Portal HRD"><i class="bi bi-briefcase text-info"></i> <span class="small fw-bold">05. Portal HRD, Kalkulator Role-Fit &amp; Kontak</span></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

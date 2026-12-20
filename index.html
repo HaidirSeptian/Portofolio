@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<html lang="id" data-bs-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>M Haidir Septian — Beranda &amp; Interactive Playground | Web, IoT &amp; Leadership Portfolio</title>
+  <meta name="description" content="Portofolio interaktif M Haidir Septian — Mahasiswa D3 Manajemen Informatika Politeknik Negeri Lampung (IPK 3.66/4.00), Web Developer (PHP, Python, JS, MySQL), Juara IoT/Embedded System, & Ketua Umum UKM English Club Polinela." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5.3.3 CSS & Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Multi-Page Transition Curtain -->
+  <div class="page-transition-curtain">
+    <div class="curtain-loader-badge mb-2" id="curtainLabel">Memuat Halaman...</div>
+    <div class="small text-white-50">M Haidir Septian • Interactive Portfolio</div>
+  </div>
+
+  <!-- Custom Magnetic Cursor -->
+  <div id="cursor-dot" class="cursor-dot d-none d-lg-block"></div>
+  <div id="cursor-ring" class="cursor-ring d-none d-lg-block"></div>
+
+  <!-- TOP FLOATING MULTI-PAGE NAVBAR -->
+  <nav class="floating-nav" aria-label="Main Navigation">
+    <div class="nav-pill-container">
+      <a href="index.html" class="nav-brand-chip" data-page-transition data-page-title="Beranda & Playground">
+        <img src="assets/profile-haidir.jpg" alt="M Haidir Septian" class="nav-avatar" />
+        <span class="fw-extrabold">Haidir.dev</span>
+        <span class="status-dot" title="Siap Direkrut / Open for Internship & Full-Time"></span>
+      </a>
+
+      <!-- 5 Separate Pages Navigation -->
+      <div class="nav-links d-none d-lg-flex align-items-center gap-1">
+        <a href="index.html" class="nav-pill-link active" data-page-transition data-page-title="01 • Interactive Playground">
+          <i class="bi bi-controller"></i> Beranda
+        </a>
+        <a href="about.html" class="nav-pill-link" data-page-transition data-page-title="02 • Profil, Pendidikan & Skill Lab">
+          <i class="bi bi-person-badge"></i> Profil &amp; Keahlian
+        </a>
+        <a href="projects.html" class="nav-pill-link" data-page-transition data-page-title="03 • Laboratorium Proyek & Simulator">
+          <i class="bi bi-cpu"></i> Lab Proyek
+        </a>
+        <a href="experience.html" class="nav-pill-link" data-page-transition data-page-title="04 • Kepemimpinan & Penghargaan">
+          <i class="bi bi-trophy"></i> Pengalaman &amp; Juara
+        </a>
+        <a href="contact.html" class="nav-pill-link" data-page-transition data-page-title="05 • Portal HRD & Kontak">
+          <i class="bi bi-briefcase"></i> Portal HRD
+        </a>
+      </div>
+
+      <div class="nav-actions d-flex align-items-center gap-2">
+        <button type="button" class="btn-canvas-tool d-none d-sm-inline-flex align-items-center gap-1" data-bs-toggle="modal" data-bs-target="#hrdQuickModal" title="Menu Cepat HRD (Ctrl+K)">
+          <i class="bi bi-command text-danger"></i> <span>HRD</span> <span class="kbd-hint">Ctrl+K</span>
+        </button>
+        <button type="button" class="btn-canvas-tool" id="btnThemeToggle" title="Ubah Tema Terang / Gelap">
+          <i class="bi bi-moon-stars-fill" id="themeIcon"></i>
+        </button>
+        <a href="assets/CV-M-Haidir-Septian.pdf" target="_blank" class="btn btn-sm btn-dark rounded-pill px-3 fw-bold">
+          <i class="bi bi-file-earmark-pdf-fill text-danger me-1"></i>Unduh CV
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- MOBILE BOTTOM NAVIGATION BAR -->
+  <div class="mobile-bottom-nav d-lg-none">
+    <a href="index.html" class="mobile-nav-item active" data-page-transition data-page-title="Beranda"><i class="bi bi-controller"></i><span>Beranda</span></a>
+    <a href="about.html" class="mobile-nav-item" data-page-transition data-page-title="Profil & Skill"><i class="bi bi-person-badge"></i><span>Profil</span></a>
+    <a href="projects.html" class="mobile-nav-item" data-page-transition data-page-title="Lab Proyek"><i class="bi bi-cpu"></i><span>Proyek</span></a>
+    <a href="experience.html" class="mobile-nav-item" data-page-transition data-page-title="Prestasi"><i class="bi bi-trophy"></i><span>Juara</span></a>
+    <a href="contact.html" class="mobile-nav-item" data-page-transition data-page-title="Portal HRD"><i class="bi bi-briefcase"></i><span>HRD</span></a>
+  </div>
+
+  <!-- =====================================================================
+       HERO STAGE: NATALIE ALMOSA INTERACTIVE DRAGGABLE PLAYGROUND
+       ===================================================================== -->
+  <section id="playground" class="almosa-outer-wrapper">
+    <div class="almosa-coral-frame">
+      <div class="almosa-stage">
+        <div class="stage-bg-pattern"></div>
+
+        <!-- TOP EDITORIAL BIO HEADER (Natalie Almosa 2-Column Editorial Style) -->
+        <header class="almosa-editorial-header">
+          <div class="row g-3 g-lg-4 align-items-start">
+            <div class="col-12 col-md-5">
+              <p class="editorial-paragraph mb-0">
+                <strong>M Haidir Septian</strong> adalah mahasiswa
+                <a href="about.html" class="editorial-link" data-page-transition data-page-title="Profil & Pendidikan">D3 Manajemen Informatika Politeknik Negeri Lampung</a>
+                (<span class="editorial-highlight">IPK 3.66 / 4.00</span>) dengan fokus pada pengembangan perangkat lunak, sistem informasi, dan
+                <button type="button" class="editorial-link" data-project-open="iot">Internet of Things (IoT)</button>.
+                Berpengalaman membangun sistem berbasis web menggunakan
+                <button type="button" class="editorial-link" data-project-open="webapp">PHP, Python, JavaScript, dan MySQL</button>.
+              </p>
+            </div>
+            <div class="col-12 col-md-5">
+              <p class="editorial-paragraph mb-0">
+                Peraih <strong>3 penghargaan</strong> tingkat kabupaten, nasional, dan internasional pada bidang
+                <button type="button" class="editorial-link" data-project-open="smartfeeder">AI Smart Feeder</button> &amp;
+                <button type="button" class="editorial-link" data-project-open="iot">Embedded System</button>.
+                Sebagai <button type="button" class="editorial-link" data-project-open="leadership">Ketua Umum UKM English Club Polinela</button>,
+                ia sukses memimpin <button type="button" class="editorial-link" data-project-open="epa2026">EPA National 2026 (120 peserta)</button>
+                dan <button type="button" class="editorial-link" data-project-open="theatre2026">Theatre in Motion Vol II (176% target)</button>.
+              </p>
+            </div>
+            <div class="col-12 col-md-2 text-md-end position-relative">
+              <button type="button" class="editorial-contact-trigger" id="contactPopoverBtn" aria-expanded="false">
+                contact <i class="bi bi-chevron-down small ms-1"></i>
+              </button>
+
+              <!-- Top-Right Quick Contact & Resume Dropdown -->
+              <div class="almosa-contact-dropdown shadow-lg text-start" id="contactDropdown">
+                <div class="d-flex align-items-center gap-3 pb-3 mb-3 border-bottom">
+                  <img src="assets/profile-haidir.jpg" alt="M Haidir Septian" class="dropdown-avatar" />
+                  <div>
+                    <h6 class="mb-0 fw-extrabold">M Haidir Septian</h6>
+                    <small class="text-muted">IPK 3.66 • Web, IoT &amp; Leader</small>
+                  </div>
+                </div>
+                <div class="d-grid gap-2">
+                  <a href="mailto:haidirseptian5@gmail.com" class="contact-quick-item">
+                    <span class="icon-box bg-danger-subtle text-danger"><i class="bi bi-envelope-fill"></i></span>
+                    <div class="text-truncate">
+                      <div class="small fw-bold">Email Resmi</div>
+                      <div class="extra-small text-muted text-truncate">haidirseptian5@gmail.com</div>
+                    </div>
+                  </a>
+                  <a href="https://wa.me/6289699456795" target="_blank" rel="noopener" class="contact-quick-item">
+                    <span class="icon-box bg-success-subtle text-success"><i class="bi bi-whatsapp"></i></span>
+                    <div>
+                      <div class="small fw-bold">Telepon / WhatsApp</div>
+                      <div class="extra-small text-muted">+62 896 9945 6795</div>
+                    </div>
+                  </a>
+                  <a href="https://instagram.com/hdrst24" target="_blank" rel="noopener" class="contact-quick-item">
+                    <span class="icon-box bg-warning-subtle text-warning-emphasis"><i class="bi bi-instagram"></i></span>
+                    <div>
+                      <div class="small fw-bold">Instagram</div>
+                      <div class="extra-small text-muted">@hdrst24</div>
+                    </div>
+                  </a>
+                  <button type="button" class="contact-quick-item text-start border-0 bg-transparent w-100" id="btnCopyEmail">
+                    <span class="icon-box bg-primary-subtle text-primary"><i class="bi bi-clipboard-check"></i></span>
+                    <div>
+                      <div class="small fw-bold" id="copyEmailLabel">Salin Alamat Email</div>
+                      <div class="extra-small text-muted">Klik untuk salin otomatis</div>
+                    </div>
+                  </button>
+                  <a href="assets/CV-M-Haidir-Septian.pdf" target="_blank" class="contact-quick-item">
+                    <span class="icon-box bg-dark text-white"><i class="bi bi-file-earmark-pdf-fill"></i></span>
+                    <div>
+                      <div class="small fw-bold">Buka CV Resmi (PDF ATS)</div>
+                      <div class="extra-small text-muted">Siap diunduh oleh HRD</div>
+                    </div>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </header>
+
+        <!-- Interactive Playground Toolbar -->
+        <div class="canvas-hint-pill">
+          <span class="pulse-badge"><i class="bi bi-stars me-1"></i>INTERACTIVE STAGE</span>
+          <span>Seret (drag) stiker &amp; kartu proyek, atau <strong>klik kartu</strong> untuk membuka simulasi!</span>
+          <div class="d-inline-flex gap-1 ms-auto">
+            <button type="button" class="btn-gravity-toggle" id="btnFloatMode">
+              <i class="bi bi-magic me-1"></i>Float: ON
+            </button>
+            <button type="button" class="btn-gravity-toggle" id="btnShuffleCanvas">
+              <i class="bi bi-shuffle me-1"></i>Acak
+            </button>
+            <button type="button" class="btn-gravity-toggle" id="btnResetCanvas">
+              <i class="bi bi-arrow-counterclockwise me-1"></i>Reset
+            </button>
+          </div>
+        </div>
+
+        <!-- ===============================================================
+             DRAGGABLE CANVAS AREA (8 Expressive Stickers + 5 Project Cards)
+             =============================================================== -->
+        <div class="almosa-canvas-area" id="canvasArea">
+
+          <!-- 8 EXPRESSIVE STICKERS (Natalie Almosa Style) -->
+          <div class="draggable-item almosa-sticker sticker-pink" style="--init-left: 2%; --init-top: 2%; --init-rot: -14deg;" data-reaction="Halo Tim HRD! Saya M Haidir Septian 👋">
+            <svg viewBox="0 0 100 100" class="sticker-svg">
+              <circle cx="50" cy="50" r="48" fill="#FF6B8B" />
+              <path d="M30 38 Q35 28 42 38" stroke="#fff" stroke-width="5" stroke-linecap="round" fill="none"/>
+              <path d="M58 38 Q65 28 70 38" stroke="#fff" stroke-width="5" stroke-linecap="round" fill="none"/>
+              <path d="M32 60 Q50 78 68 60" stroke="#fff" stroke-width="5" stroke-linecap="round" fill="none"/>
+            </svg>
+            <span class="sticker-tooltip">Klik / Seret Saya!</span>
+          </div>
+
+          <div class="draggable-item almosa-sticker sticker-yellow" style="--init-left: 1.5%; --init-top: 26%; --init-rot: -8deg;" data-reaction="IPK 3.66 / 4.00 — D3 Manajemen Informatika Polinela! 🎓">
+            <svg viewBox="0 0 100 100" class="sticker-svg">
+              <circle cx="50" cy="50" r="48" fill="#FFC82C" />
+              <path d="M28 42 Q35 34 42 42" stroke="#fff" stroke-width="5.5" stroke-linecap="round" fill="none"/>
+              <path d="M58 42 Q65 34 72 42" stroke="#fff" stroke-width="5.5" stroke-linecap="round" fill="none"/>
+              <path d="M33 62 Q50 76 67 62" stroke="#fff" stroke-width="5.5" stroke-linecap="round" fill="none"/>
+            </svg>
+            <span class="sticker-tooltip">IPK 3.66 / 4.00</span>
+          </div>
+
+          <div class="draggable-item almosa-sticker sticker-blue" style="--init-left: 2.5%; --init-top: 56%; --init-rot: 10deg;" data-reaction="Web Stack: PHP, Python, JavaScript & MySQL 💻">
+            <svg viewBox="0 0 100 100" class="sticker-svg">
+              <circle cx="50" cy="50" r="48" fill="#63B3ED" />
+              <path d="M28 45 Q35 53 42 45" stroke="#fff" stroke-width="5" stroke-linecap="round" fill="none"/>
+              <path d="M58 45 Q65 53 72 45" stroke="#fff" stroke-width="5" stroke-linecap="round" fill="none"/>
+              <path d="M40 66 Q50 73 60 66" stroke="#fff" stroke-width="5" stroke-linecap="round" fill="none"/>
+            </svg>
+            <span class="sticker-tooltip">PHP • Python • JS • MySQL</span>
+          </div>
+
+          <div class="draggable-item almosa-sticker sticker-purple" style="--init-left: 10%; --init-top: 79%; --init-rot: -12deg;" data-reaction="Prompt Engineering & AI Back-End Certified (Dicoding/IDCamp) ✨">
+            <svg viewBox="0 0 100 100" class="sticker-svg">
+              <circle cx="50" cy="50" r="48" fill="#A855F7" />
+              <path d="M34 32 L34 46 M27 39 L41 39" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+              <path d="M66 32 L66 46 M59 39 L73 39" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+              <circle cx="50" cy="54" r="6" fill="#fff"/>
+              <path d="M34 68 Q50 82 66 68" stroke="#fff" stroke-width="5" stroke-linecap="round" fill="none"/>
+            </svg>
+            <span class="sticker-tooltip">AI &amp; Prompt Eng.</span>
+          </div>
+
+          <div class="draggable-item almosa-sticker sticker-orange" style="--init-left: 42%; --init-top: 8%; --init-rot: 15deg;" data-reaction="Juara Harapan 2 Krenova Bang Radin — Smart Feeder AI 🏆">
+            <svg viewBox="0 0 100 100" class="sticker-svg">
+              <circle cx="50" cy="50" r="48" fill="#FF7A1A" />
+              <path d="M30 35 L30 47 M24 41 L36 41" stroke="#fff" stroke-width="4.5" stroke-linecap="round"/>
+              <path d="M52 28 L52 38 M47 33 L57 33" stroke="#fff" stroke-width="4.5" stroke-linecap="round"/>
+              <path d="M40 68 Q54 48 74 62" stroke="#fff" stroke-width="5" stroke-linecap="round" fill="none"/>
+              <circle cx="65" cy="45" r="4.5" fill="#fff"/>
+            </svg>
+            <span class="sticker-tooltip">Smart Feeder AI</span>
+          </div>
+
+          <div class="draggable-item almosa-sticker sticker-indigo" style="--init-left: 55%; --init-top: 3%; --init-rot: -18deg;" data-reaction="Juara 2 TeknoCom 2026 International Embedded System Competition 🌍">
+            <svg viewBox="0 0 100 100" class="sticker-svg">
+              <circle cx="50" cy="50" r="48" fill="#6D28D9" />
+              <path d="M28 50 Q38 35 48 48" stroke="#fff" stroke-width="5" stroke-linecap="round" fill="none"/>
+              <path d="M58 38 Q68 30 74 44" stroke="#fff" stroke-width="5" stroke-linecap="round" fill="none"/>
+              <path d="M40 28 Q56 20 68 32" stroke="#fff" stroke-width="4.5" stroke-linecap="round" fill="none"/>
+            </svg>
+            <span class="sticker-tooltip">Juara 2 Int'l</span>
+          </div>
+
+          <div class="draggable-item almosa-sticker sticker-red" style="--init-left: 78%; --init-top: 3%; --init-rot: 18deg;" data-reaction="Theatre in Motion Vol II: 132 Penonton dari Target 75 (176%!) 🎭">
+            <svg viewBox="0 0 100 100" class="sticker-svg">
+              <circle cx="50" cy="50" r="48" fill="#F43F5E" />
+              <path d="M35 28 L43 38" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+              <path d="M68 34 L58 40" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+              <circle cx="38" cy="48" r="4.5" fill="#fff"/>
+              <circle cx="62" cy="50" r="4.5" fill="#fff"/>
+              <path d="M38 72 Q52 56 68 68" stroke="#fff" stroke-width="5" stroke-linecap="round" fill="none"/>
+            </svg>
+            <span class="sticker-tooltip">176% Event Target!</span>
+          </div>
+
+          <div class="draggable-item almosa-sticker sticker-green" style="--init-left: 88%; --init-top: 76%; --init-rot: -10deg;" data-reaction="Juara 3 Lomba IoT ITechnoCup 2026 — Politeknik Negeri Jakarta 🤖">
+            <svg viewBox="0 0 100 100" class="sticker-svg">
+              <circle cx="50" cy="50" r="48" fill="#65D654" />
+              <path d="M28 45 L42 45 L42 33" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+              <path d="M72 45 L58 45 L58 33" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+              <path d="M38 68 L48 62 L58 70" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+            </svg>
+            <span class="sticker-tooltip">Juara 3 IoT PNJ</span>
+          </div>
+
+          <!-- ===============================================================
+               5 DRAGGABLE & CLICKABLE PROJECT MOCKUP CARDS ON CANVAS
+               =============================================================== -->
+
+          <!-- CARD 1: Smart Feeder AI Dock Card (Top-Left) -->
+          <div class="draggable-item almosa-project-card card-dock-style"
+               style="--init-left: 10%; --init-top: 7%; --init-rot: 22deg;"
+               data-project-id="smartfeeder"
+               role="button" tabindex="0">
+            <div class="card-click-badge"><i class="bi bi-arrows-angle-expand me-1"></i>Klik Simulasi</div>
+            <div class="dock-card-inner">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <span class="badge rounded-pill text-bg-warning fw-bold">🏆 Krenova Bang Radin</span>
+                <span class="extra-small fw-extrabold text-dark">AI + IoT</span>
+              </div>
+              <div class="macos-dock-bar">
+                <div class="dock-app-icon dock-blue" title="AI Engine"><i class="bi bi-cpu-fill"></i></div>
+                <div class="dock-app-icon dock-white" title="Python & JS"><i class="bi bi-filetype-py text-primary"></i><span class="dock-corner-fold"></span></div>
+                <div class="dock-app-icon dock-green" title="MySQL Database"><i class="bi bi-database-fill-check"></i></div>
+                <div class="dock-app-icon dock-calendar" title="Auto Schedule">
+                  <span class="cal-month">FEEDER</span>
+                  <span class="cal-day">AI</span>
+                </div>
+              </div>
+              <div class="mt-2 d-flex justify-content-between align-items-center">
+                <span class="extra-small text-muted fw-semibold">Smart Feeder Berbasis AI (IoT)</span>
+                <span class="extra-small fw-bold text-primary">Detail &rarr;</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- CARD 2: Sistem Administrasi Web PHP, Python, JS, MySQL (Bottom-Left) -->
+          <div class="draggable-item almosa-project-card card-tablet-style"
+               style="--init-left: 17%; --init-top: 44%; --init-rot: -28deg;"
+               data-project-id="webapp"
+               role="button" tabindex="0">
+            <div class="card-click-badge"><i class="bi bi-arrows-angle-expand me-1"></i>Klik Simulasi</div>
+            <div class="tablet-card-inner">
+              <div class="d-flex align-items-center justify-content-between mb-2">
+                <span class="tablet-action-pill"><i class="bi bi-code-slash me-1"></i> Web &amp; Back-End</span>
+                <span class="badge bg-info-subtle text-info-emphasis rounded-pill extra-small">PHP • Python • JS • MySQL</span>
+              </div>
+              <h5 class="tablet-title mb-1">Website &amp; Sistem Administrasi</h5>
+              <div class="tablet-sub text-muted mb-2">Pengembang Sistem • Integrasi Database Terstruktur</div>
+              <p class="tablet-body-text mb-2">
+                Merancang dan mengembangkan website serta sistem administrasi berbasis web menggunakan PHP, Python, JavaScript, dan MySQL.
+              </p>
+              <div class="tablet-sec-heading">Sec 1. Keamanan &amp; Pemeliharaan Berkala</div>
+              <p class="tablet-body-text mb-0">
+                Mengelola integrasi database agar aliran data berjalan aman serta pengujian fungsi sistem secara berkala.
+              </p>
+            </div>
+          </div>
+
+          <!-- CARD 3: Theatre in Motion Vol II: Aladdin Musical Drama Ticket Card (Center-Bottom) -->
+          <div class="draggable-item almosa-project-card card-ticket-style"
+               style="--init-left: 36%; --init-top: 60%; --init-rot: -8deg;"
+               data-project-id="theatre2026"
+               role="button" tabindex="0">
+            <div class="card-click-badge"><i class="bi bi-arrows-angle-expand me-1"></i>Klik Detail</div>
+            <div class="d-flex justify-content-between align-items-center mb-1">
+              <span class="badge text-bg-danger rounded-pill extra-small">🎭 25 Juli 2026 • GSG Polinela</span>
+              <span class="fw-extrabold small text-success">176% Target!</span>
+            </div>
+            <div class="fw-extrabold small mb-1">Theatre in Motion Vol II: Aladdin Musical Drama</div>
+            <div class="extra-small opacity-75 mb-2">Penanggung Jawab • Kolaborasi UKM Bidang Seni &amp; Polinela Creative</div>
+            <div class="p-2 rounded-3 bg-white bg-opacity-75 d-flex justify-content-between align-items-center">
+              <span class="extra-small fw-bold">Target: 75 Peserta</span>
+              <span class="badge text-bg-success rounded-pill">Hadir: 132 Orang 🔥</span>
+            </div>
+          </div>
+
+          <!-- CARD 4: iPhone Mockup 1 — Embedded System & IoT Champion (Center-Right) -->
+          <div class="draggable-item almosa-project-card card-iphone-style"
+               style="--init-left: 52%; --init-top: 20%; --init-rot: 8deg;"
+               data-project-id="iot"
+               role="button" tabindex="0">
+            <div class="card-click-badge"><i class="bi bi-arrows-angle-expand me-1"></i>Klik Simulasi</div>
+            <div class="iphone-frame">
+              <div class="iphone-notch-bar">
+                <span class="iphone-time">9:41</span>
+                <div class="iphone-dynamic-island"></div>
+                <span class="iphone-status-icons"><i class="bi bi-reception-4"></i> <i class="bi bi-wifi"></i></span>
+              </div>
+              <div class="d-flex justify-content-between align-items-center px-3 pt-1">
+                <i class="bi bi-cpu-fill small text-primary"></i>
+                <span class="fw-extrabold extra-small tracking-wide">IOT-CHAMP 26</span>
+                <i class="bi bi-circle-fill text-success extra-small"></i>
+              </div>
+              <div class="iphone-tabs d-flex border-bottom mt-1">
+                <div class="iphone-tab active">Embedded</div>
+                <div class="iphone-tab">IoT Node</div>
+              </div>
+              <div class="iphone-body p-3">
+                <div class="fw-bold small mb-2 lh-sm">3x Penghargaan<br>IoT &amp; Embedded</div>
+                <div class="mascot-highlight-card p-3 rounded-4 text-white position-relative overflow-hidden">
+                  <div class="mascot-bot-art mx-auto mb-2">
+                    <div class="bot-ears"><span></span><span></span></div>
+                    <div class="bot-head">
+                      <div class="bot-visor">
+                        <span class="bot-eye">&gt;</span><span class="bot-eye">&lt;</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="extra-small text-uppercase opacity-75 fw-bold">INT'L &amp; NATIONAL PODIUM</div>
+                  <div class="h6 fw-extrabold mb-0">TeknoCom &amp; PNJ</div>
+                  <div class="extra-small opacity-90 mt-1">JUARA 2 INT'L EMBEDDED<br>JUARA 3 IOT ITECHNOCUP</div>
+                </div>
+                <div class="d-flex justify-content-between align-items-center mt-2 pt-1">
+                  <span class="extra-small fw-bold">Live Sensors</span>
+                  <span class="iphone-plus-btn"><i class="bi bi-plus-lg"></i></span>
+                  <span class="extra-small text-muted">UTI &amp; PNJ</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- CARD 5: iPhone Mockup 2 — Ketua Umum UKM E-Club & EPA National 2026 (Far-Right) -->
+          <div class="draggable-item almosa-project-card card-iphone-style card-iphone-dark"
+               style="--init-left: 72%; --init-top: 18%; --init-rot: 11deg;"
+               data-project-id="epa2026"
+               role="button" tabindex="0">
+            <div class="card-click-badge"><i class="bi bi-arrows-angle-expand me-1"></i>Klik Detail</div>
+            <div class="iphone-frame">
+              <div class="iphone-notch-bar text-white">
+                <span class="iphone-time">9:41</span>
+                <div class="iphone-dynamic-island"></div>
+                <span class="iphone-status-icons"><i class="bi bi-wifi"></i> <i class="bi bi-battery-full"></i></span>
+              </div>
+              <div class="p-3 text-white">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <span class="fw-bold small">Leadership</span>
+                  <div class="d-flex gap-2 extra-small">
+                    <i class="bi bi-globe2"></i>
+                    <i class="bi bi-award-fill text-warning"></i>
+                  </div>
+                </div>
+                <div class="discover-visual-card rounded-4 p-3 d-flex flex-column justify-content-between">
+                  <div class="d-flex align-items-center gap-2">
+                    <img src="assets/profile-haidir.jpg" alt="Haidir" class="mini-pill-avatar" />
+                    <span class="badge bg-dark bg-opacity-50 rounded-pill extra-small">@hdrst24</span>
+                  </div>
+                  <div class="mt-3 pt-2">
+                    <div class="fw-extrabold small text-white">EPA National 2026 &amp; Ketua Umum</div>
+                    <div class="extra-small text-white-50">17-18 &amp; 24-25 Okt 2026 • Target 120 Peserta Tercapai!</div>
+                    <div class="d-flex justify-content-between align-items-center mt-2">
+                      <span class="badge bg-white text-dark extra-small fw-bold">120 Peserta</span>
+                      <span class="extra-small text-warning fw-bold">100% Goal</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="iphone-body bg-white p-3">
+                <div class="fw-extrabold small text-dark mb-1">UKM English Club Polinela</div>
+                <div class="extra-small text-muted mb-2">Ketua Umum 2026–2027 • Penanggung Jawab Nasional</div>
+                <div class="d-flex justify-content-around align-items-center pt-1 border-top">
+                  <i class="bi bi-house-door-fill text-dark"></i>
+                  <span class="iphone-rainbow-plus"><i class="bi bi-plus"></i></span>
+                  <i class="bi bi-people-fill text-muted"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div><!-- /almosa-canvas-area -->
+
+        <!-- Bottom Bar inside Stage -->
+        <div class="almosa-stage-footer d-flex flex-wrap justify-content-between align-items-center gap-2 pt-2 border-top">
+          <div class="d-flex align-items-center gap-2">
+            <span class="badge rounded-pill text-bg-dark"><i class="bi bi-hand-index-thumb me-1"></i>Interactive Stage</span>
+            <span class="small text-muted" id="reactionToast">Klik atau seret kartu di atas untuk melihat detail proyek &amp; pencapaian ✨</span>
+          </div>
+          <div class="d-flex flex-wrap gap-2">
+            <a href="projects.html" class="btn btn-sm btn-outline-dark rounded-pill px-3 fw-bold" data-page-transition data-page-title="03 • Laboratorium Proyek">
+              Buka Lab Simulasi Proyek &rarr;
+            </a>
+            <a href="contact.html" class="btn btn-sm btn-danger rounded-pill px-3 fw-bold" data-page-transition data-page-title="05 • Portal HRD & Kontak">
+              Kalkulator Kecocokan HRD &rarr;
+            </a>
+          </div>
+        </div>
+
+      </div><!-- /almosa-stage -->
+    </div><!-- /almosa-coral-frame -->
+  </section>
+
+  <!-- =====================================================================
+       HRD EXECUTIVE MULTI-PAGE DIRECTORY (Explore the 5 Dedicated Pages)
+       ===================================================================== -->
+  <section class="py-5">
+    <div class="container">
+      <div class="text-center mb-5 reveal-up">
+        <span class="section-eyebrow">EKSPLORASI MULTI-HALAMAN UNTUK HRD &amp; REKRUTER</span>
+        <h2 class="section-title">Jelajahi 5 Halaman Interaktif Portofolio</h2>
+        <p class="text-muted mx-auto" style="max-width: 680px;">
+          Setiap halaman dirancang khusus dengan simulasi interaktif agar Tim HRD dan User Teknis dapat menguji langsung kompetensi pemrograman, IoT, dan kepemimpinan M Haidir Septian.
+        </p>
+      </div>
+
+      <div class="row g-4">
+        <!-- Page Card 1: About & CLI Lab -->
+        <div class="col-12 col-md-6 col-lg-3 reveal-up">
+          <a href="about.html" class="text-decoration-none text-reset d-block h-100" data-page-transition data-page-title="02 • Profil, Pendidikan & Skill Lab">
+            <div class="bento-card tilt-card p-4 h-100 d-flex flex-column justify-content-between">
+              <div>
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                  <span class="badge rounded-pill bg-primary-subtle text-primary-emphasis px-3 py-2 fw-bold">Halaman 02</span>
+                  <i class="bi bi-arrow-up-right-circle-fill fs-4 text-primary"></i>
+                </div>
+                <h3 class="h5 fw-extrabold mb-2">Profil, Pendidikan &amp; Terminal CLI</h3>
+                <p class="small text-muted mb-0">
+                  Eksplorasi profil D3 Manajemen Informatika Polinela (IPK 3.66/4.00), konsol terminal interaktif, serta matriks keahlian PHP, Python, JS, MySQL &amp; IoT.
+                </p>
+              </div>
+              <div class="mt-4 pt-3 border-top d-flex justify-content-between align-items-center">
+                <span class="extra-small fw-bold text-primary">Buka Halaman Profil</span>
+                <i class="bi bi-chevron-right text-primary"></i>
+              </div>
+            </div>
+          </a>
+        </div>
+
+        <!-- Page Card 2: Interactive Project Lab -->
+        <div class="col-12 col-md-6 col-lg-3 reveal-up">
+          <a href="projects.html" class="text-decoration-none text-reset d-block h-100" data-page-transition data-page-title="03 • Laboratorium Proyek & Simulator">
+            <div class="bento-card tilt-card p-4 h-100 d-flex flex-column justify-content-between">
+              <div>
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                  <span class="badge rounded-pill bg-success-subtle text-success-emphasis px-3 py-2 fw-bold">Halaman 03</span>
+                  <i class="bi bi-arrow-up-right-circle-fill fs-4 text-success"></i>
+                </div>
+                <h3 class="h5 fw-extrabold mb-2">Laboratorium Proyek &amp; 4 Simulator Live</h3>
+                <p class="small text-muted mb-0">
+                  Coba langsung simulator CRUD MySQL, kalkulator inferensi Smart Feeder AI, osiloskop sensor Embedded IoT, dan dashboard KPI acara nasional.
+                </p>
+              </div>
+              <div class="mt-4 pt-3 border-top d-flex justify-content-between align-items-center">
+                <span class="extra-small fw-bold text-success">Uji Simulator Proyek</span>
+                <i class="bi bi-chevron-right text-success"></i>
+              </div>
+            </div>
+          </a>
+        </div>
+
+        <!-- Page Card 3: Experience, Leadership & Awards -->
+        <div class="col-12 col-md-6 col-lg-3 reveal-up">
+          <a href="experience.html" class="text-decoration-none text-reset d-block h-100" data-page-transition data-page-title="04 • Kepemimpinan & Penghargaan">
+            <div class="bento-card tilt-card p-4 h-100 d-flex flex-column justify-content-between">
+              <div>
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                  <span class="badge rounded-pill bg-warning-subtle text-warning-emphasis px-3 py-2 fw-bold">Halaman 04</span>
+                  <i class="bi bi-arrow-up-right-circle-fill fs-4 text-warning-emphasis"></i>
+                </div>
+                <h3 class="h5 fw-extrabold mb-2">Kepemimpinan, Juara &amp; Sertifikasi</h3>
+                <p class="small text-muted mb-0">
+                  Rekam jejak Ketua Umum UKM E-Club, EPA National 2026 (120 peserta), Theatre in Motion Vol II (132 hadir / 176%), &amp; 3 Piala Juara IoT/AI.
+                </p>
+              </div>
+              <div class="mt-4 pt-3 border-top d-flex justify-content-between align-items-center">
+                <span class="extra-small fw-bold text-warning-emphasis">Lihat Hall of Fame</span>
+                <i class="bi bi-chevron-right text-warning-emphasis"></i>
+              </div>
+            </div>
+          </a>
+        </div>
+
+        <!-- Page Card 4: HRD Role Fit & Contact Portal -->
+        <div class="col-12 col-md-6 col-lg-3 reveal-up">
+          <a href="contact.html" class="text-decoration-none text-reset d-block h-100" data-page-transition data-page-title="05 • Portal HRD & Kontak">
+            <div class="bento-card tilt-card p-4 h-100 d-flex flex-column justify-content-between">
+              <div>
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                  <span class="badge rounded-pill bg-danger-subtle text-danger-emphasis px-3 py-2 fw-bold">Halaman 05</span>
+                  <i class="bi bi-arrow-up-right-circle-fill fs-4 text-danger"></i>
+                </div>
+                <h3 class="h5 fw-extrabold mb-2">Portal HRD, Role-Fit &amp; Surat Lamaran</h3>
+                <p class="small text-muted mb-0">
+                  Kalkulator kecocokan posisi untuk HRD, Generator Surat Lamaran otomatis, unduh CV PDF ATS resmi, serta kontak WhatsApp &amp; Email instan.
+                </p>
+              </div>
+              <div class="mt-4 pt-3 border-top d-flex justify-content-between align-items-center">
+                <span class="extra-small fw-bold text-danger">Buka Portal Rekrutmen</span>
+                <i class="bi bi-chevron-right text-danger"></i>
+              </div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="py-4 border-top">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+      <div class="small text-muted">
+        &copy; 2026 <strong>M Haidir Septian</strong> • D3 Manajemen Informatika Politeknik Negeri Lampung (IPK 3.66/4.00)
+      </div>
+      <div class="d-flex flex-wrap gap-3 small">
+        <a href="about.html" class="text-decoration-none" data-page-transition data-page-title="Profil & Keahlian">Profil</a>
+        <a href="projects.html" class="text-decoration-none" data-page-transition data-page-title="Lab Proyek">Proyek</a>
+        <a href="experience.html" class="text-decoration-none" data-page-transition data-page-title="Pengalaman & Juara">Prestasi</a>
+        <a href="contact.html" class="text-decoration-none" data-page-transition data-page-title="Portal HRD">Portal HRD</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODAL 1: DYNAMIC PROJECT DETAIL MODAL -->
+  <div class="modal fade" id="projectDetailModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+      <div class="modal-content rounded-4 border-0 shadow-lg">
+        <div class="modal-header border-0 pb-0 pt-4 px-4">
+          <div>
+            <span class="badge rounded-pill text-bg-primary mb-2" id="projectModalCategory">Kategori</span>
+            <h3 class="modal-title h4 fw-extrabold" id="projectModalTitle">Judul Proyek</h3>
+          </div>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Tutup"></button>
+        </div>
+        <div class="modal-body p-4" id="projectModalBody"></div>
+        <div class="modal-footer border-0 pt-0 px-4 pb-4 d-flex justify-content-between">
+          <button type="button" class="btn btn-light rounded-pill px-4" data-bs-dismiss="modal">Tutup</button>
+          <a href="projects.html" class="btn btn-dark rounded-pill px-4 fw-bold" data-page-transition data-page-title="03 • Laboratorium Proyek">
+            Buka Simulator Lengkap di Lab Proyek &rarr;
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL 2: HRD QUICK COMMAND PALETTE (CTRL + K) -->
+  <div class="modal fade" id="hrdQuickModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content rounded-4 border-0 shadow-lg">
+        <div class="modal-header border-bottom px-4 py-3">
+          <h5 class="modal-title h6 fw-extrabold mb-0"><i class="bi bi-command text-danger me-2"></i>Menu Cepat HRD &amp; Navigasi</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Tutup"></button>
+        </div>
+        <div class="modal-body p-3">
+          <div class="extra-small fw-bold text-uppercase text-muted px-2 mb-2">Pindah Halaman</div>
+          <div class="d-grid gap-1 mb-3">
+            <a href="index.html" class="contact-quick-item" data-page-transition data-page-title="01 • Beranda"><i class="bi bi-controller text-danger"></i> <span class="small fw-bold">01. Beranda &amp; Interactive Playground</span></a>
+            <a href="about.html" class="contact-quick-item" data-page-transition data-page-title="02 • Profil & Skill Lab"><i class="bi bi-person-badge text-primary"></i> <span class="small fw-bold">02. Profil, Pendidikan &amp; Terminal Skill Lab</span></a>
+            <a href="projects.html" class="contact-quick-item" data-page-transition data-page-title="03 • Lab Proyek"><i class="bi bi-cpu text-success"></i> <span class="small fw-bold">03. Laboratorium Proyek &amp; 4 Simulator Live</span></a>
+            <a href="experience.html" class="contact-quick-item" data-page-transition data-page-title="04 • Pengalaman & Juara"><i class="bi bi-trophy text-warning"></i> <span class="small fw-bold">04. Kepemimpinan, Teater, Juara &amp; Sertifikasi</span></a>
+            <a href="contact.html" class="contact-quick-item" data-page-transition data-page-title="05 • Portal HRD"><i class="bi bi-briefcase text-info"></i> <span class="small fw-bold">05. Portal HRD, Kalkulator Role-Fit &amp; Kontak</span></a>
+          </div>
+          <div class="extra-small fw-bold text-uppercase text-muted px-2 mb-2">Dokumen &amp; Kontak Cepat</div>
+          <div class="d-grid gap-1">
+            <a href="assets/CV-M-Haidir-Septian.pdf" download="CV-M-Haidir-Septian.pdf" class="contact-quick-item"><i class="bi bi-file-earmark-pdf-fill text-danger"></i> <span class="small fw-bold">Unduh CV Resmi (PDF ATS)</span></a>
+            <a href="https://wa.me/6289699456795" target="_blank" class="contact-quick-item"><i class="bi bi-whatsapp text-success"></i> <span class="small fw-bold">Hubungi via WhatsApp (+62 896 9945 6795)</span></a>
+            <a href="mailto:haidirseptian5@gmail.com" class="contact-quick-item"><i class="bi bi-envelope-fill text-primary"></i> <span class="small fw-bold">Kirim Email (haidirseptian5@gmail.com)</span></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap JS & Custom Script -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

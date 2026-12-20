@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="id" data-bs-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portal Rekrutmen HRD, CV &amp; Kontak — M Haidir Septian</title>
+  <meta name="description" content="Portal HRD & Kontak M Haidir Septian — Kalkulator kecocokan posisi, generator surat lamaran, unduh CV PDF ATS resmi, serta kontak WhatsApp, Email, dan Instagram." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5.3.3 CSS & Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Multi-Page Transition Curtain -->
+  <div class="page-transition-curtain">
+    <div class="curtain-loader-badge mb-2" id="curtainLabel">05 • Portal HRD &amp; Kontak</div>
+    <div class="small text-white-50">M Haidir Septian • Interactive Portfolio</div>
+  </div>
+
+  <!-- Custom Magnetic Cursor -->
+  <div id="cursor-dot" class="cursor-dot d-none d-lg-block"></div>
+  <div id="cursor-ring" class="cursor-ring d-none d-lg-block"></div>
+
+  <!-- TOP FLOATING MULTI-PAGE NAVBAR -->
+  <nav class="floating-nav" aria-label="Main Navigation">
+    <div class="nav-pill-container">
+      <a href="index.html" class="nav-brand-chip" data-page-transition data-page-title="01 • Beranda & Playground">
+        <img src="assets/profile-haidir.jpg" alt="M Haidir Septian" class="nav-avatar" />
+        <span class="fw-extrabold">Haidir.dev</span>
+        <span class="status-dot"></span>
+      </a>
+
+      <div class="nav-links d-none d-lg-flex align-items-center gap-1">
+        <a href="index.html" class="nav-pill-link" data-page-transition data-page-title="01 • Interactive Playground">
+          <i class="bi bi-controller"></i> Beranda
+        </a>
+        <a href="about.html" class="nav-pill-link" data-page-transition data-page-title="02 • Profil, Pendidikan & Skill Lab">
+          <i class="bi bi-person-badge"></i> Profil &amp; Keahlian
+        </a>
+        <a href="projects.html" class="nav-pill-link" data-page-transition data-page-title="03 • Laboratorium Proyek & Simulator">
+          <i class="bi bi-cpu"></i> Lab Proyek
+        </a>
+        <a href="experience.html" class="nav-pill-link" data-page-transition data-page-title="04 • Kepemimpinan & Penghargaan">
+          <i class="bi bi-trophy"></i> Pengalaman &amp; Juara
+        </a>
+        <a href="contact.html" class="nav-pill-link active" data-page-transition data-page-title="05 • Portal HRD & Kontak">
+          <i class="bi bi-briefcase"></i> Portal HRD
+        </a>
+      </div>
+
+      <div class="nav-actions d-flex align-items-center gap-2">
+        <button type="button" class="btn-canvas-tool d-none d-sm-inline-flex align-items-center gap-1" data-bs-toggle="modal" data-bs-target="#hrdQuickModal">
+          <i class="bi bi-command text-danger"></i> <span>HRD</span> <span class="kbd-hint">Ctrl+K</span>
+        </button>
+        <button type="button" class="btn-canvas-tool" id="btnThemeToggle">
+          <i class="bi bi-moon-stars-fill" id="themeIcon"></i>
+        </button>
+        <a href="assets/CV-M-Haidir-Septian.pdf" target="_blank" class="btn btn-sm btn-dark rounded-pill px-3 fw-bold">
+          <i class="bi bi-file-earmark-pdf-fill text-danger me-1"></i>Unduh CV
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- MOBILE BOTTOM NAVIGATION BAR -->
+  <div class="mobile-bottom-nav d-lg-none">
+    <a href="index.html" class="mobile-nav-item" data-page-transition data-page-title="Beranda"><i class="bi bi-controller"></i><span>Beranda</span></a>
+    <a href="about.html" class="mobile-nav-item" data-page-transition data-page-title="Profil & Skill"><i class="bi bi-person-badge"></i><span>Profil</span></a>
+    <a href="projects.html" class="mobile-nav-item" data-page-transition data-page-title="Lab Proyek"><i class="bi bi-cpu"></i><span>Proyek</span></a>
+    <a href="experience.html" class="mobile-nav-item" data-page-transition data-page-title="Prestasi"><i class="bi bi-trophy"></i><span>Juara</span></a>
+    <a href="contact.html" class="mobile-nav-item active" data-page-transition data-page-title="Portal HRD"><i class="bi bi-briefcase"></i><span>HRD</span></a>
+  </div>
+
+  <!-- SUBPAGE HERO -->
+  <section class="subpage-hero">
+    <div class="container">
+      <div class="subpage-hero-card reveal-up">
+        <div class="row g-4 align-items-center">
+          <div class="col-12 col-lg-8">
+            <span class="section-eyebrow">HALAMAN 05 • HRD RECRUITMENT &amp; CONTACT HUB</span>
+            <h1 class="display-6 fw-extrabold mb-3">Portal Khusus HRD: Kalkulator Kecocokan Posisi, CV ATS &amp; Kontak Instan</h1>
+            <p class="text-muted mb-0">
+              Pilih posisi yang sedang Anda buka untuk melihat analisis kecocokan otomatis M Haidir Septian, unduh dokumen CV PDF ATS terbaru, atau kirim undangan wawancara dalam satu klik.
+            </p>
+          </div>
+          <div class="col-12 col-lg-4 text-lg-end">
+            <a href="assets/CV-M-Haidir-Septian.pdf" download="CV-M-Haidir-Septian.pdf" class="btn btn-danger rounded-pill px-4 py-2 fw-bold">
+              <i class="bi bi-download me-2"></i>Unduh CV Resmi (PDF ATS)
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       INTERACTIVE HRD ROLE-FIT CALCULATOR
+       ===================================================================== -->
+  <section class="pb-5">
+    <div class="container">
+      <div class="bento-card p-4 p-xl-5 reveal-up">
+        <div class="row g-4 align-items-center">
+          <div class="col-12 col-lg-5">
+            <span class="section-eyebrow">INTERACTIVE HRD ASSESSMENT</span>
+            <h2 class="h4 fw-extrabold mb-2">Kalkulator Kecocokan Kandidat</h2>
+            <p class="small text-muted mb-3">
+              Klik salah satu posisi di bawah ini untuk menganalisis bukti kompetensi nyata dari CV M Haidir Septian:
+            </p>
+            <div class="d-grid gap-2">
+              <button type="button" class="role-fit-btn active" data-role-key="webdev">
+                <div class="d-flex justify-content-between align-items-center">
+                  <span class="fw-extrabold small"><i class="bi bi-code-slash text-primary me-2"></i>Web Developer / Back-End Engineer</span>
+                  <span class="badge text-bg-primary rounded-pill">98% Match</span>
+                </div>
+                <div class="extra-small text-muted mt-1">PHP, Python, JavaScript, MySQL &amp; AI Back-End</div>
+              </button>
+
+              <button type="button" class="role-fit-btn" data-role-key="iot">
+                <div class="d-flex justify-content-between align-items-center">
+                  <span class="fw-extrabold small"><i class="bi bi-cpu-fill text-warning me-2"></i>IoT &amp; Embedded System / AI Engineer</span>
+                  <span class="badge text-bg-warning rounded-pill">97% Match</span>
+                </div>
+                <div class="extra-small text-muted mt-1">3x Juara Kompetisi IoT, Embedded System &amp; Smart Feeder AI</div>
+              </button>
+
+              <button type="button" class="role-fit-btn" data-role-key="leader">
+                <div class="d-flex justify-content-between align-items-center">
+                  <span class="fw-extrabold small"><i class="bi bi-people-fill text-danger me-2"></i>Project Manager / MT / Event &amp; Team Leader</span>
+                  <span class="badge text-bg-danger rounded-pill">99% Match</span>
+                </div>
+                <div class="extra-small text-muted mt-1">Ketua Umum UKM E-Club, EPA National (100%) &amp; Theatre Vol II (176%)</div>
+              </button>
+            </div>
+          </div>
+
+          <div class="col-12 col-lg-7">
+            <div class="p-4 rounded-4 bg-body-tertiary border" id="roleFitOutput">
+              <div class="d-flex flex-column flex-sm-row align-items-sm-center gap-3 mb-3 pb-3 border-bottom">
+                <div class="match-ring-badge flex-shrink-0">
+                  <span class="fs-4 lh-1">98%</span>
+                  <span class="extra-small">MATCH</span>
+                </div>
+                <div>
+                  <span class="badge bg-success-subtle text-success-emphasis rounded-pill mb-1">Rekomendasi HRD</span>
+                  <h4 class="h5 fw-extrabold mb-1">Web Developer / Back-End Engineer (PHP, Python, JS, MySQL)</h4>
+                  <p class="small text-muted mb-0">
+                    Sangat cocok untuk tim engineering yang membutuhkan pengembang web &amp; back-end dengan fondasi database MySQL yang kuat serta pemahaman AI modern.
+                  </p>
+                </div>
+              </div>
+              <h6 class="extra-small fw-bold text-uppercase tracking-wide text-muted mb-2">Bukti Kompetensi &amp; Rekam Jejak Nyata:</h6>
+              <ul class="list-unstyled small mb-0">
+                <li class="mb-2"><i class="bi bi-patch-check-fill text-success me-2"></i>Berpengalaman merancang &amp; mengembangkan website serta sistem administrasi menggunakan PHP, Python, JavaScript, dan MySQL.</li>
+                <li class="mb-2"><i class="bi bi-patch-check-fill text-success me-2"></i>Tersertifikasi AI Back-End Developer Learning Path &amp; Prompt Engineering for Software Developer (Dicoding / IDCamp 2025).</li>
+                <li><i class="bi bi-patch-check-fill text-success me-2"></i>IPK 3.66 / 4.00 di D3 Manajemen Informatika Politeknik Negeri Lampung.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       CONTACT FORM + INTERACTIVE COVER LETTER GENERATOR
+       ===================================================================== -->
+  <section class="pb-5">
+    <div class="container">
+      <div class="row g-4">
+
+        <!-- Left: Direct Contact & WhatsApp/Email Form -->
+        <div class="col-12 col-lg-5 reveal-up">
+          <div class="bento-card p-4 p-xl-5 h-100">
+            <span class="section-eyebrow">KONTAK LANGSUNG</span>
+            <h3 class="h4 fw-extrabold mb-3">Kirim Undangan Wawancara atau Diskusi Proyek</h3>
+
+            <div class="d-grid gap-2 mb-4">
+              <a href="https://wa.me/6289699456795" target="_blank" rel="noopener" class="info-pill text-decoration-none">
+                <i class="bi bi-whatsapp text-success fs-5"></i>
+                <div>
+                  <div class="extra-small text-muted">Telepon / WhatsApp</div>
+                  <div class="fw-extrabold">+62 896 9945 6795</div>
+                </div>
+              </a>
+              <a href="mailto:haidirseptian5@gmail.com" class="info-pill text-decoration-none">
+                <i class="bi bi-envelope-at-fill text-primary fs-5"></i>
+                <div>
+                  <div class="extra-small text-muted">Email</div>
+                  <div class="fw-extrabold">haidirseptian5@gmail.com</div>
+                </div>
+              </a>
+              <a href="https://instagram.com/hdrst24" target="_blank" rel="noopener" class="info-pill text-decoration-none">
+                <i class="bi bi-instagram text-danger fs-5"></i>
+                <div>
+                  <div class="extra-small text-muted">Instagram</div>
+                  <div class="fw-extrabold">@hdrst24</div>
+                </div>
+              </a>
+              <div class="info-pill">
+                <i class="bi bi-geo-alt-fill text-warning-emphasis fs-5"></i>
+                <div>
+                  <div class="extra-small text-muted">Alamat</div>
+                  <div class="fw-bold small">KP Baru Kota Karang Gg Masjid Jami Nurul Huda 1 LK 1</div>
+                </div>
+              </div>
+            </div>
+
+            <form id="interactiveContactForm" class="pt-3 border-top">
+              <div class="row g-2">
+                <div class="col-sm-6">
+                  <label class="form-label extra-small fw-bold">Nama Anda / HRD</label>
+                  <input type="text" class="form-control form-control-sm" id="senderName" placeholder="Ibu/Bapak HRD" required />
+                </div>
+                <div class="col-sm-6">
+                  <label class="form-label extra-small fw-bold">Perusahaan / Instansi</label>
+                  <input type="text" class="form-control form-control-sm" id="senderOrg" placeholder="PT Teknologi Indonesia" />
+                </div>
+                <div class="col-12">
+                  <label class="form-label extra-small fw-bold">Topik Keperluan</label>
+                  <select class="form-select form-select-sm" id="messageTopic">
+                    <option value="Undangan Interview / Rekrutmen Web & Back-End Developer">Undangan Interview / Rekrutmen Web &amp; Back-End Developer</option>
+                    <option value="Penawaran Magang / Internship IT & IoT">Penawaran Magang / Internship IT &amp; IoT</option>
+                    <option value="Proyek Pengembangan Website (PHP, Python, JS, MySQL)">Proyek Pengembangan Website (PHP, Python, JS, MySQL)</option>
+                    <option value="Kemitraan Organisasi / Acara Nasional">Kemitraan Organisasi / Acara Nasional</option>
+                  </select>
+                </div>
+                <div class="col-12">
+                  <label class="form-label extra-small fw-bold">Pesan</label>
+                  <textarea class="form-control form-control-sm" id="senderMessage" rows="3" placeholder="Halo M Haidir Septian, kami tertarik mengundang Anda..." required></textarea>
+                </div>
+                <div class="col-12 d-flex flex-wrap gap-2 pt-2">
+                  <button type="submit" class="btn btn-sm btn-success rounded-pill px-3 fw-bold flex-grow-1">
+                    <i class="bi bi-whatsapp me-1"></i>Kirim via WhatsApp
+                  </button>
+                  <button type="button" id="btnSendEmail" class="btn btn-sm btn-dark rounded-pill px-3 fw-bold flex-grow-1">
+                    <i class="bi bi-envelope-paper-fill me-1"></i>Kirim via Email
+                  </button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+
+        <!-- Right: Interactive Cover Letter Generator & PDF CV Download -->
+        <div class="col-12 col-lg-7 reveal-up">
+          <div class="bento-card p-4 p-xl-5 h-100">
+            <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3">
+              <div>
+                <span class="section-eyebrow mb-0">GENERATOR SURAT LAMARAN &amp; DOKUMEN CV</span>
+                <h3 class="h4 fw-extrabold mb-0">Surat Lamaran Interaktif</h3>
+              </div>
+              <div class="d-flex gap-2">
+                <a href="assets/CV-M-Haidir-Septian.pdf" target="_blank" class="btn btn-sm btn-outline-danger rounded-pill px-3 fw-bold">
+                  <i class="bi bi-file-earmark-pdf-fill me-1"></i>Lihat PDF CV
+                </a>
+                <button type="button" class="btn btn-sm btn-primary rounded-pill px-3 fw-bold" id="btnCopyCoverLetter">
+                  <i class="bi bi-clipboard-check me-1"></i>Salin Surat
+                </button>
+              </div>
+            </div>
+
+            <div class="row g-2 mb-3 p-3 rounded-4 bg-body-tertiary border">
+              <div class="col-sm-6">
+                <label class="form-label extra-small fw-bold mb-1">Kustomisasi Nama Perusahaan</label>
+                <input type="text" id="clCompany" class="form-control form-control-sm" value="PT Solusi Digital Nusantara" />
+              </div>
+              <div class="col-sm-6">
+                <label class="form-label extra-small fw-bold mb-1">Posisi yang Dilamar</label>
+                <input type="text" id="clRole" class="form-control form-control-sm" value="Web Developer / Back-End Engineer" />
+              </div>
+            </div>
+
+            <div class="p-4 rounded-4 border bg-body" id="coverLetterOutput">
+              <div class="d-flex flex-wrap justify-content-between border-bottom pb-3 mb-3 gap-2">
+                <div>
+                  <h5 class="fw-extrabold mb-0">M Haidir Septian</h5>
+                  <div class="extra-small text-muted">KP Baru Kota Karang Gg Masjid Jami Nurul Huda 1 LK 1</div>
+                </div>
+                <div class="text-sm-end extra-small">
+                  <div>haidirseptian5@gmail.com • +62 896 9945 6795</div>
+                  <div>Instagram: @hdrst24</div>
+                </div>
+              </div>
+
+              <p class="small mb-3">
+                Kepada Yth.<br>
+                <strong>Tim HRD / Rekrutmen <span id="clCompanyPreview">PT Solusi Digital Nusantara</span></strong><br>
+                di Tempat
+              </p>
+              <p class="small">Dengan hormat,</p>
+              <p class="small">
+                Saya <strong>M Haidir Septian</strong>, mahasiswa D3 Manajemen Informatika Politeknik Negeri Lampung (<strong>IPK 3.66 / 4.00</strong>) dengan konsentrasi Pengembangan Perangkat Lunak, Sistem Informasi &amp; Internet of Things, bermaksud mengajukan diri untuk posisi <strong><span id="clRolePreview">Web Developer / Back-End Engineer</span></strong> di <span id="clCompanyPreview2">PT Solusi Digital Nusantara</span>.
+              </p>
+              <p class="small">
+                Saya berpengalaman membangun website dan sistem administrasi berbasis web menggunakan <strong>PHP, Python, JavaScript, dan MySQL</strong>, serta telah meraih tiga penghargaan di tingkat kabupaten, nasional, dan internasional: <strong>Juara 2 Embedded System Competition TeknoCom 2026 International Competition (UTI)</strong>, <strong>Juara 3 Lomba IoT ITechnoCup 2026 (Politeknik Negeri Jakarta)</strong>, dan <strong>Juara Harapan 2 Krenova Bang Radin (Smart Feeder Berbasis AI)</strong>. Kompetensi saya juga diperkuat dengan 3 sertifikasi AI &amp; Prompt Engineering dari Dicoding/IDCamp (2025).
+              </p>
+              <p class="small">
+                Sebagai <strong>Ketua Umum UKM English Club Politeknik Negeri Lampung (2026–2027)</strong>, saya terbiasa memimpin tim lintas divisi dan mengelola acara berskala besar, termasuk menjadi Penanggung Jawab <strong>English Proficiency Awards National 2026</strong> (17–18 &amp; 24–25 Oktober 2026 dengan target 120 peserta tercapai) serta <strong>Theatre in Motion Vol II: Aladdin Musical Drama</strong> (25 Juli 2026 di GSG Polinela yang mencatat kehadiran 132 orang dari target 75 peserta / 176%).
+              </p>
+              <p class="small mb-2">
+                Besar harapan saya untuk dapat berdiskusi lebih lanjut pada sesi wawancara. Terima kasih atas waktu dan perhatian Bapak/Ibu.
+              </p>
+              <p class="small mb-0">Hormat saya,<br><strong>M Haidir Septian</strong></p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="py-4 border-top">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+      <div class="small text-muted">&copy; 2026 <strong>M Haidir Septian</strong> • Halaman 05: Portal HRD &amp; Kontak</div>
+      <div class="d-flex gap-2">
+        <a href="experience.html" class="btn btn-sm btn-outline-secondary rounded-pill px-3" data-page-transition data-page-title="04 • Pengalaman & Juara">&larr; Halaman 04: Prestasi</a>
+        <a href="index.html" class="btn btn-sm btn-dark rounded-pill px-3" data-page-transition data-page-title="01 • Beranda">Kembali ke Beranda &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- HRD QUICK COMMAND MODAL -->
+  <div class="modal fade" id="hrdQuickModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content rounded-4 border-0 shadow-lg">
+        <div class="modal-header border-bottom px-4 py-3">
+          <h5 class="modal-title h6 fw-extrabold mb-0"><i class="bi bi-command text-danger me-2"></i>Menu Cepat HRD &amp; Navigasi</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Tutup"></button>
+        </div>
+        <div class="modal-body p-3">
+          <div class="d-grid gap-1">
+            <a href="index.html" class="contact-quick-item" data-page-transition data-page-title="01 • Beranda"><i class="bi bi-controller text-danger"></i> <span class="small fw-bold">01. Beranda &amp; Interactive Playground</span></a>
+            <a href="about.html" class="contact-quick-item" data-page-transition data-page-title="02 • Profil & Skill Lab"><i class="bi bi-person-badge text-primary"></i> <span class="small fw-bold">02. Profil, Pendidikan &amp; Terminal Skill Lab</span></a>
+            <a href="projects.html" class="contact-quick-item" data-page-transition data-page-title="03 • Lab Proyek"><i class="bi bi-cpu text-success"></i> <span class="small fw-bold">03. Laboratorium Proyek &amp; 4 Simulator Live</span></a>
+            <a href="experience.html" class="contact-quick-item" data-page-transition data-page-title="04 • Pengalaman & Juara"><i class="bi bi-trophy text-warning"></i> <span class="small fw-bold">04. Kepemimpinan, Teater, Juara &amp; Sertifikasi</span></a>
+            <a href="contact.html" class="contact-quick-item" data-page-transition data-page-title="05 • Portal HRD"><i class="bi bi-briefcase text-info"></i> <span class="small fw-bold">05. Portal HRD, Kalkulator Role-Fit &amp; Kontak</span></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

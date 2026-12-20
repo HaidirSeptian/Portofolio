@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="id" data-bs-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Laboratorium Proyek &amp; Simulator Interaktif — M Haidir Septian</title>
+  <meta name="description" content="Laboratorium Proyek Interaktif M Haidir Septian — Simulasi Sistem Administrasi Web (PHP, Python, JS, MySQL), Smart Feeder Berbasis AI (IoT), Embedded System, dan Manajemen Acara Nasional." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5.3.3 CSS & Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Multi-Page Transition Curtain -->
+  <div class="page-transition-curtain">
+    <div class="curtain-loader-badge mb-2" id="curtainLabel">03 • Laboratorium Proyek</div>
+    <div class="small text-white-50">M Haidir Septian • Interactive Portfolio</div>
+  </div>
+
+  <!-- Custom Magnetic Cursor -->
+  <div id="cursor-dot" class="cursor-dot d-none d-lg-block"></div>
+  <div id="cursor-ring" class="cursor-ring d-none d-lg-block"></div>
+
+  <!-- TOP FLOATING MULTI-PAGE NAVBAR -->
+  <nav class="floating-nav" aria-label="Main Navigation">
+    <div class="nav-pill-container">
+      <a href="index.html" class="nav-brand-chip" data-page-transition data-page-title="01 • Beranda & Playground">
+        <img src="assets/profile-haidir.jpg" alt="M Haidir Septian" class="nav-avatar" />
+        <span class="fw-extrabold">Haidir.dev</span>
+        <span class="status-dot"></span>
+      </a>
+
+      <div class="nav-links d-none d-lg-flex align-items-center gap-1">
+        <a href="index.html" class="nav-pill-link" data-page-transition data-page-title="01 • Interactive Playground">
+          <i class="bi bi-controller"></i> Beranda
+        </a>
+        <a href="about.html" class="nav-pill-link" data-page-transition data-page-title="02 • Profil, Pendidikan & Skill Lab">
+          <i class="bi bi-person-badge"></i> Profil &amp; Keahlian
+        </a>
+        <a href="projects.html" class="nav-pill-link active" data-page-transition data-page-title="03 • Laboratorium Proyek & Simulator">
+          <i class="bi bi-cpu"></i> Lab Proyek
+        </a>
+        <a href="experience.html" class="nav-pill-link" data-page-transition data-page-title="04 • Kepemimpinan & Penghargaan">
+          <i class="bi bi-trophy"></i> Pengalaman &amp; Juara
+        </a>
+        <a href="contact.html" class="nav-pill-link" data-page-transition data-page-title="05 • Portal HRD & Kontak">
+          <i class="bi bi-briefcase"></i> Portal HRD
+        </a>
+      </div>
+
+      <div class="nav-actions d-flex align-items-center gap-2">
+        <button type="button" class="btn-canvas-tool d-none d-sm-inline-flex align-items-center gap-1" data-bs-toggle="modal" data-bs-target="#hrdQuickModal">
+          <i class="bi bi-command text-danger"></i> <span>HRD</span> <span class="kbd-hint">Ctrl+K</span>
+        </button>
+        <button type="button" class="btn-canvas-tool" id="btnThemeToggle">
+          <i class="bi bi-moon-stars-fill" id="themeIcon"></i>
+        </button>
+        <a href="assets/CV-M-Haidir-Septian.pdf" target="_blank" class="btn btn-sm btn-dark rounded-pill px-3 fw-bold">
+          <i class="bi bi-file-earmark-pdf-fill text-danger me-1"></i>Unduh CV
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- MOBILE BOTTOM NAVIGATION BAR -->
+  <div class="mobile-bottom-nav d-lg-none">
+    <a href="index.html" class="mobile-nav-item" data-page-transition data-page-title="Beranda"><i class="bi bi-controller"></i><span>Beranda</span></a>
+    <a href="about.html" class="mobile-nav-item" data-page-transition data-page-title="Profil & Skill"><i class="bi bi-person-badge"></i><span>Profil</span></a>
+    <a href="projects.html" class="mobile-nav-item active" data-page-transition data-page-title="Lab Proyek"><i class="bi bi-cpu"></i><span>Proyek</span></a>
+    <a href="experience.html" class="mobile-nav-item" data-page-transition data-page-title="Prestasi"><i class="bi bi-trophy"></i><span>Juara</span></a>
+    <a href="contact.html" class="mobile-nav-item" data-page-transition data-page-title="Portal HRD"><i class="bi bi-briefcase"></i><span>HRD</span></a>
+  </div>
+
+  <!-- SUBPAGE HERO -->
+  <section class="subpage-hero">
+    <div class="container">
+      <div class="subpage-hero-card reveal-up">
+        <div class="row g-4 align-items-center">
+          <div class="col-12 col-lg-8">
+            <span class="section-eyebrow">HALAMAN 03 • INTERACTIVE PROJECT LABORATORY</span>
+            <h1 class="display-6 fw-extrabold mb-3">Uji Langsung Simulasi Proyek Web, AI Smart Feeder &amp; IoT</h1>
+            <p class="text-muted mb-0">
+              Bukan sekadar daftar proyek statis — halaman ini menyediakan <strong>4 simulator interaktif</strong> agar Tim HRD dan Rekruter Teknis dapat melihat cara kerja sistem yang dikembangkan oleh M Haidir Septian.
+            </p>
+          </div>
+          <div class="col-12 col-lg-4 text-lg-end">
+            <a href="experience.html" class="btn btn-dark rounded-pill px-4 py-2 fw-bold" data-page-transition data-page-title="04 • Kepemimpinan & Penghargaan">
+              Lihat Piala &amp; Kepemimpinan &rarr;
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       4 INTERACTIVE PROJECT SIMULATORS
+       ===================================================================== -->
+  <section class="pb-5">
+    <div class="container">
+      <div class="row g-4">
+
+        <!-- SIMULATOR 1: WEB DEVELOPER / PENGEMBANG SISTEM (PHP, PYTHON, JS, MYSQL) -->
+        <div class="col-12 col-lg-6 reveal-up">
+          <div class="bento-card tilt-card p-4 p-xl-5 h-100 d-flex flex-column justify-content-between">
+            <div>
+              <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3">
+                <span class="badge rounded-pill text-bg-primary px-3 py-2">01 • Web &amp; Back-End System</span>
+                <div class="d-flex gap-1">
+                  <span class="tech-tag">PHP</span>
+                  <span class="tech-tag">Python</span>
+                  <span class="tech-tag">JavaScript</span>
+                  <span class="tech-tag">MySQL</span>
+                </div>
+              </div>
+              <h2 class="h4 fw-extrabold mb-2">Website &amp; Sistem Administrasi Terintegrasi</h2>
+              <p class="small text-muted mb-3">
+                Merancang dan mengembangkan website serta sistem administrasi berbasis web menggunakan <strong>PHP, Python, JavaScript, dan MySQL</strong>. Mengelola integrasi database agar aliran data sistem berjalan aman dan terstruktur, serta melakukan pemeliharaan dan pengujian fungsi sistem secara berkala.
+              </p>
+            </div>
+
+            <!-- Interactive CRUD & SQL Query Simulator -->
+            <div class="simulator-box">
+              <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-2">
+                <span class="extra-small fw-extrabold text-uppercase text-primary">
+                  <i class="bi bi-database-fill-gear me-1"></i>Live Simulator: MySQL &amp; Back-End Engine
+                </span>
+                <div class="d-flex flex-wrap gap-1">
+                  <button type="button" class="btn btn-sm btn-primary rounded-pill extra-small fw-bold" id="btnSimAddRow">
+                    + Insert Data
+                  </button>
+                  <button type="button" class="btn btn-sm btn-outline-secondary rounded-pill extra-small fw-bold" id="btnSimFilter">
+                    Query Select
+                  </button>
+                  <button type="button" class="btn btn-sm btn-outline-success rounded-pill extra-small fw-bold" id="btnSimSecurity">
+                    Audit Keamanan
+                  </button>
+                </div>
+              </div>
+
+              <div class="p-2 rounded-3 bg-dark text-info font-monospace extra-small mb-3" id="simSqlOutput">
+                SELECT id, modul, stack, status FROM sistem_administrasi ORDER BY id DESC; -- Ready
+              </div>
+
+              <div class="table-responsive">
+                <table class="table table-sm align-middle extra-small mb-0">
+                  <thead>
+                    <tr>
+                      <th>ID</th>
+                      <th>Modul Sistem</th>
+                      <th>Teknologi</th>
+                      <th>Status</th>
+                    </tr>
+                  </thead>
+                  <tbody id="simTableBody">
+                    <tr>
+                      <td>#104</td>
+                      <td>Manajemen Hak Akses &amp; Auth</td>
+                      <td><span class="badge bg-primary-subtle text-primary">PHP • MySQL</span></td>
+                      <td><span class="badge bg-success-subtle text-success">SECURE</span></td>
+                    </tr>
+                    <tr>
+                      <td>#103</td>
+                      <td>Otomasi Pelaporan Data</td>
+                      <td><span class="badge bg-info-subtle text-info-emphasis">Python • MySQL</span></td>
+                      <td><span class="badge bg-success-subtle text-success">ACTIVE</span></td>
+                    </tr>
+                    <tr>
+                      <td>#102</td>
+                      <td>Dashboard Interaktif Admin</td>
+                      <td><span class="badge bg-warning-subtle text-warning-emphasis">JS • Bootstrap</span></td>
+                      <td><span class="badge bg-success-subtle text-success">TESTED</span></td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- SIMULATOR 2: SMART FEEDER BERBASIS AI (IOT) — KRENOVA BANG RADIN -->
+        <div class="col-12 col-lg-6 reveal-up">
+          <div class="bento-card tilt-card p-4 p-xl-5 h-100 d-flex flex-column justify-content-between">
+            <div>
+              <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3">
+                <span class="badge rounded-pill text-bg-warning px-3 py-2 fw-bold">02 • Juara Harapan 2 Krenova Bang Radin</span>
+                <div class="d-flex gap-1">
+                  <span class="tech-tag">AI</span>
+                  <span class="tech-tag">Internet of Things</span>
+                  <span class="tech-tag">Python</span>
+                </div>
+              </div>
+              <h2 class="h4 fw-extrabold mb-2">Smart Feeder Berbasis AI (IoT)</h2>
+              <p class="small text-muted mb-3">
+                Mengembangkan karya pemberi pakan pintar berbasis <strong>Artificial Intelligence (AI)</strong> dan <strong>Internet of Things (IoT)</strong> yang meraih penghargaan pada ajang <strong>Krenova Bang Radin — Pemerintah Kabupaten Lampung Selatan</strong>.
+              </p>
+            </div>
+
+            <!-- Interactive Smart Feeder AI Calculator -->
+            <div class="simulator-box">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <span class="extra-small fw-extrabold text-uppercase text-warning-emphasis">
+                  <i class="bi bi-robot me-1"></i>Live Simulator: Kalkulasi Takaran Pakan AI
+                </span>
+                <span class="badge bg-success-subtle text-success extra-small">Sensor IoT: ONLINE</span>
+              </div>
+
+              <label for="feederDensity" class="form-label small fw-bold d-flex justify-content-between mb-1">
+                <span>Populasi / Kapasitas Kolam:</span>
+                <span class="text-primary fw-extrabold" id="feederDensityVal">180 ekor</span>
+              </label>
+              <input type="range" class="form-range mb-3" id="feederDensity" min="50" max="500" step="10" value="180" />
+
+              <div class="d-flex justify-content-between align-items-center">
+                <span class="extra-small text-muted">Geser slider lalu klik tombol inferensi AI:</span>
+                <button type="button" class="btn btn-sm btn-warning rounded-pill px-3 fw-bold" id="btnRunFeederAi">
+                  <i class="bi bi-cpu-fill me-1"></i>Jalankan Inferensi AI
+                </button>
+              </div>
+
+              <div class="mt-3 p-3 rounded-3 bg-success-subtle text-success-emphasis small d-none" id="feederAiResult"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- SIMULATOR 3: EMBEDDED SYSTEM & IOT (JUARA 2 TEKNOCOM INT'L & JUARA 3 ITECHNOCUP PNJ) -->
+        <div class="col-12 col-lg-6 reveal-up">
+          <div class="bento-card tilt-card p-4 p-xl-5 h-100 d-flex flex-column justify-content-between">
+            <div>
+              <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3">
+                <span class="badge rounded-pill text-bg-dark px-3 py-2">03 • Juara 2 Int'l &amp; Juara 3 Nasional</span>
+                <div class="d-flex gap-1">
+                  <span class="tech-tag">Embedded System</span>
+                  <span class="tech-tag">IoT Telemetry</span>
+                </div>
+              </div>
+              <h2 class="h4 fw-extrabold mb-2">Embedded System &amp; IoT Telemetry Architecture</h2>
+              <p class="small text-muted mb-3">
+                Sistem tertanam dan perangkat IoT berpresisi tinggi yang memenangkan <strong>Juara 2 Embedded System Competition — TeknoCom 2026 International Competition (Universitas Teknokrat Indonesia)</strong> dan <strong>Juara 3 Lomba IoT ITechnoCup 2026 (HMP TIK Politeknik Negeri Jakarta)</strong>.
+              </p>
+            </div>
+
+            <!-- Live Canvas Wave Oscilloscope Simulator -->
+            <div class="simulator-box">
+              <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-2">
+                <span class="extra-small fw-extrabold text-uppercase" style="color: #7c3aed;" id="iotTelemetryLabel">
+                  📡 Mode Normal Telemetry Aktif (100Hz • Latency 8ms)
+                </span>
+                <button type="button" class="btn btn-sm btn-dark rounded-pill extra-small fw-bold" id="btnIotBoost">
+                  <i class="bi bi-lightning-charge-fill text-warning me-1"></i>Toggle High-Freq (250Hz)
+                </button>
+              </div>
+              <div class="rounded-3 bg-body p-2 border text-center">
+                <canvas id="iotWaveCanvas" width="460" height="90" style="width: 100%; height: 90px;"></canvas>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- SIMULATOR 4: NATIONAL & CAMPUS EVENT LEADERSHIP KPI DASHBOARD -->
+        <div class="col-12 col-lg-6 reveal-up">
+          <div class="bento-card tilt-card p-4 p-xl-5 h-100 d-flex flex-column justify-content-between">
+            <div>
+              <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3">
+                <span class="badge rounded-pill text-bg-danger px-3 py-2">04 • National &amp; Campus Event Director</span>
+                <div class="d-flex gap-1">
+                  <span class="tech-tag">Manajemen Acara</span>
+                  <span class="tech-tag">Kepemimpinan</span>
+                </div>
+              </div>
+              <h2 class="h4 fw-extrabold mb-2">EPA National 2026 &amp; Theatre in Motion Vol II</h2>
+              <p class="small text-muted mb-3">
+                Sebagai Penanggung Jawab Utama, berhasil mengeksekusi kompetisi nasional <strong>English Proficiency Awards National 2026</strong> serta pementasan <strong>Theatre in Motion Vol II: Aladdin Musical Drama</strong> dengan capaian peserta melampaui target.
+              </p>
+            </div>
+
+            <!-- Event Target vs Realization Visual Dashboard -->
+            <div class="simulator-box">
+              <div class="extra-small fw-extrabold text-uppercase text-danger mb-3">
+                <i class="bi bi-bar-chart-fill me-1"></i>Verifikasi Realisasi vs Target Peserta (Data CV 2026)
+              </div>
+
+              <div class="mb-3">
+                <div class="d-flex justify-content-between small fw-bold mb-1">
+                  <span>🏆 EPA National 2026 (17-18 &amp; 24-25 Okt 2026)</span>
+                  <span class="text-primary">120 / 120 Peserta (100% Target)</span>
+                </div>
+                <div class="progress" style="height: 10px;">
+                  <div class="progress-bar bg-primary progress-bar-striped progress-bar-animated rounded-pill" style="width: 100%"></div>
+                </div>
+              </div>
+
+              <div>
+                <div class="d-flex justify-content-between small fw-bold mb-1">
+                  <span>🎭 Theatre in Motion Vol II (25 Juli 2026 • GSG Polinela)</span>
+                  <span class="text-success">132 / 75 Orang (176% Target! 🔥)</span>
+                </div>
+                <div class="progress" style="height: 10px;">
+                  <div class="progress-bar bg-success progress-bar-striped progress-bar-animated rounded-pill" style="width: 100%"></div>
+                </div>
+                <div class="extra-small text-muted mt-2">
+                  Kolaborasi dengan <strong>UKM Bidang Seni</strong> dan <strong>Komunitas Polinela Creative</strong> pada pementasan <em>“Aladdin Musical Drama”</em>.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="py-4 border-top">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+      <div class="small text-muted">&copy; 2026 <strong>M Haidir Septian</strong> • Halaman 03: Laboratorium Proyek</div>
+      <div class="d-flex gap-2">
+        <a href="about.html" class="btn btn-sm btn-outline-secondary rounded-pill px-3" data-page-transition data-page-title="02 • Profil & Keahlian">&larr; Halaman 02: Profil</a>
+        <a href="experience.html" class="btn btn-sm btn-dark rounded-pill px-3" data-page-transition data-page-title="04 • Pengalaman & Juara">Halaman 04: Pengalaman &amp; Juara &rarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- HRD QUICK COMMAND MODAL -->
+  <div class="modal fade" id="hrdQuickModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content rounded-4 border-0 shadow-lg">
+        <div class="modal-header border-bottom px-4 py-3">
+          <h5 class="modal-title h6 fw-extrabold mb-0"><i class="bi bi-command text-danger me-2"></i>Menu Cepat HRD &amp; Navigasi</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Tutup"></button>
+        </div>
+        <div class="modal-body p-3">
+          <div class="d-grid gap-1">
+            <a href="index.html" class="contact-quick-item" data-page-transition data-page-title="01 • Beranda"><i class="bi bi-controller text-danger"></i> <span class="small fw-bold">01. Beranda &amp; Interactive Playground</span></a>
+            <a href="about.html" class="contact-quick-item" data-page-transition data-page-title="02 • Profil & Skill Lab"><i class="bi bi-person-badge text-primary"></i> <span class="small fw-bold">02. Profil, Pendidikan &amp; Terminal Skill Lab</span></a>
+            <a href="projects.html" class="contact-quick-item" data-page-transition data-page-title="03 • Lab Proyek"><i class="bi bi-cpu text-success"></i> <span class="small fw-bold">03. Laboratorium Proyek &amp; 4 Simulator Live</span></a>
+            <a href="experience.html" class="contact-quick-item" data-page-transition data-page-title="04 • Pengalaman & Juara"><i class="bi bi-trophy text-warning"></i> <span class="small fw-bold">04. Kepemimpinan, Teater, Juara &amp; Sertifikasi</span></a>
+            <a href="contact.html" class="contact-quick-item" data-page-transition data-page-title="05 • Portal HRD"><i class="bi bi-briefcase text-info"></i> <span class="small fw-bold">05. Portal HRD, Kalkulator Role-Fit &amp; Kontak</span></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
